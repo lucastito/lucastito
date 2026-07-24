@@ -1,90 +1,86 @@
-# Hi, I'm Lucas Tito 👋
+<div align="center">
 
-I'm a **Product Manager** with a strong background in **Agile**, **Software Engineering**, and **Product Strategy**.
+# Lucas Tito
 
-I enjoy solving complex problems by combining product thinking, systems thinking, software architecture, and Generative AI. While most of my professional experience is focused on product leadership, I also enjoy building software, experimenting with new technologies, and transforming ideas into real products.
+Idioma / Language / Idioma: [English](#english) · [Português](#português) · [Español](#español)
 
----
+🌐 **[lucastito.com](https://lucastito.com)** · 📊 **[Dashboard](https://lucastito.com/dashboard/)** · ✉️ contato@lucastito.com · 💼 **[LinkedIn](https://www.linkedin.com/in/ltito)**
 
-## 🚀 What you'll find here
-
-This GitHub is a collection of my public work, academic projects, experiments, and personal initiatives.
-
-Some highlights include:
-
-- 📊 **Visual Analytics Platform** — My M.Sc. research project, a React and Python platform built on AWS that enables researchers to explore epidemiological datasets without writing SQL.
-- 🌌 **Star Wars WAR** — A desktop adaptation of the classic WAR (Risk) board game.
-- 🛡️ **Guardian Angel** — An Arduino-based monitoring system with motion and fall detection, integrated with Android push notifications.
-- 🗣️ **Alexa Skill** — A custom Alexa skill developed as a personal project.
-- 🎓 Undergraduate projects covering Graph Theory, Routing Algorithms, Game Theory, Computer Architecture, and Software Engineering.
+</div>
 
 ---
 
-## 🔒 Private Projects
+## English
 
-Some of my projects are intentionally private while they continue to evolve.
+**I turn complex contexts into simple decisions.**
 
-- 🥗 **NutriFlow** — An AI-powered ecosystem that connects nutritionists and patients through real-time data and intelligent workflows.
-- 🎓 **Ensina Brasil** — An educational initiative focused on extending learning beyond the classroom through technology.
+Product & Delivery leader who connects business, product, strategy, technology and AI to clarify choices, align people and ship measurable results. I lead product — and I build it.
 
----
+### What lives here
+Two kinds of work:
 
-## ✍️ Writing
+- 🔒 **Products and editorial work in the making** — private while they evolve. This is where most of my current building happens.
+- 🌐 **Public repositories** — tools, research and experiments that might help someone. Some are pinned above.
 
-I'm currently writing books about:
+The full story — cases, books, talks, articles — is on **[lucastito.com](https://lucastito.com)**.
 
-- Product Management
-- Artificial Intelligence
-- Software Engineering
-- Strategy
-- Creativity
+### How I work with AI
+LLMs · retrieval (RAG, knowledge graphs) · semantic search & embeddings · classical ML & NLP · agents & MCP · evaluation metrics.
+*What each product combines stays in the product.*
 
----
-
-## 🌱 Current Focus
-
-I'm currently deepening my knowledge in:
-
-- Agentic AI
-- Multi-agent Systems
-- LLM Applications
-- Prompt Engineering
-- Model Context Protocol (MCP)
-- RAG
-- Embeddings
-- Vector Databases
-- AI-assisted Software Engineering
-
-I regularly experiment with tools such as **Claude Code**, **Codex**, **Lovable**, **Supabase**, and other modern AI development platforms.
+### Writing
+📬 **[Substack](https://lucastito.substack.com)** (AI, technical) · ✍️ **[Medium](https://medium.com/@lucastito)** (product) · 📚 co-author of 6 published books, 4 more in progress.
 
 ---
 
-## 💻 Technical Background
+## Português
 
-Although my career is centered around Product Management, I have experience working with:
+**Transformo contextos complexos em decisões simples.**
 
-- Java
-- Python
-- React
-- Flutter
-- SQL
-- AWS
+Líder de produto e entrega que conecta negócio, produto, estratégia, tecnologia e IA para clarear escolhas, alinhar pessoas e entregar resultados mensuráveis. Lidero produto — e construo.
+
+### O que vive aqui
+Dois tipos de trabalho:
+
+- 🔒 **Produtos e conteúdos editoriais em construção** — privados enquanto evoluem. É onde acontece a maior parte do que estou construindo hoje.
+- 🌐 **Repositórios públicos** — ferramentas, pesquisa e experimentos que podem ajudar alguém. Alguns estão fixados acima.
+
+A história completa — cases, livros, palestras, artigos — está em **[lucastito.com](https://lucastito.com)**.
+
+### Como trabalho com IA
+LLMs · recuperação (RAG, grafos de conhecimento) · busca semântica e embeddings · ML clássico e NLP · agentes e MCP · métricas de avaliação.
+*O que cada produto combina fica no produto.*
+
+### Escrita
+📬 **[Substack](https://lucastito.substack.com)** (IA, técnico) · ✍️ **[Medium](https://medium.com/@lucastito)** (produto) · 📚 coautor de 6 livros publicados, 4 em andamento.
 
 ---
 
-## 📈 Beyond Code
+## Español
 
-Most of my professional portfolio is not code.
+**Transformo contextos complejos en decisiones simples.**
 
-Over the years, I've led product strategy, agile transformations, portfolio management, governance, and AI initiatives across fintechs and digital platforms.
+Líder de producto y entrega que conecta negocio, producto, estrategia, tecnología e IA para aclarar decisiones, alinear personas y entregar resultados medibles. Lidero producto — y lo construyo.
 
-I'm gradually publishing portfolio artifacts, frameworks, and practical resources here on GitHub alongside my software projects.
+### Lo que vive aquí
+Dos tipos de trabajo:
+
+- 🔒 **Productos y contenidos editoriales en construcción** — privados mientras evolucionan. Es donde ocurre la mayor parte de lo que estoy construyendo hoy.
+- 🌐 **Repositorios públicos** — herramientas, investigación y experimentos que pueden ayudar a alguien. Algunos están fijados arriba.
+
+La historia completa — casos, libros, charlas, artículos — está en **[lucastito.com](https://lucastito.com)**.
+
+### Cómo trabajo con IA
+LLMs · recuperación (RAG, grafos de conocimiento) · búsqueda semántica y embeddings · ML clásico y NLP · agentes y MCP · métricas de evaluación.
+*Lo que cada producto combina se queda en el producto.*
+
+### Escritura
+📬 **[Substack](https://lucastito.substack.com)** (IA, técnico) · ✍️ **[Medium](https://medium.com/@lucastito)** (producto) · 📚 coautor de 6 libros publicados, 4 en curso.
+
+<div align="center">
 
 ---
 
-## 🤝 Let's Connect
+[⬆ Voltar ao topo / Back to top / Volver arriba](#lucas-tito) · [lucastito.com](https://lucastito.com) · contato@lucastito.com
 
-💼 LinkedIn  
-https://www.linkedin.com/in/ltito
-
-📧 Feel free to connect if you'd like to discuss Product Management, AI, Software Engineering, or potential collaborations.
+</div>
