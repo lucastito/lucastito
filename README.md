@@ -1,6 +1,6 @@
 <div align="center">
 
-# Lucas Tito
+![Lucas Tito](./assets/banner.png)
 
 Idioma / Language / Idioma: [English](#english) · [Português](#português) · [Español](#español)
 
@@ -81,6 +81,6 @@ LLMs · recuperación (RAG, grafos de conocimiento) · búsqueda semántica y em
 
 ---
 
-[⬆ Voltar ao topo / Back to top / Volver arriba](#lucas-tito) · [lucastito.com](https://lucastito.com) · contato@lucastito.com
+[⬆ Voltar ao topo / Back to top / Volver arriba](#english) · [lucastito.com](https://lucastito.com) · contato@lucastito.com
 
 </div>
